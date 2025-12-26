@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mani Sankar | Senior Mechanical Design Engineer</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #000000;
+            color: #ffffff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 4px solid #ffffff;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h1, h2 {
+            border-bottom: 2px solid #000000;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+        .info p {
+            margin: 5px 0;
+        }
+        footer {
+            background-color: #000000;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="mani-sankar-profile.jpg" alt="Mani Sankar">
+    <h1>Mani Sankar</h1>
+    <p>Senior Mechanical Design Engineer</p>
+    <p>6+ years of experience in CAD modeling, Inventor, SolidWorks, AutoCAD, GD&T, workflow automation, Inventor API, SQL integration</p>
+</header>
+
+<section>
+    <h2>Core Skills</h2>
+    <ul>
+        <li>Advanced Parametric 3D Modeling (Inventor, SolidWorks)</li>
+        <li>Complex Surfacing & Reverse Engineering</li>
+        <li>Fabrication & Manufacturing Drawings with GD&T</li>
+        <li>Workflow Automation (iLogic, Inventor API, .NET)</li>
+        <li>SQL Database Integration for CAD Data</li>
+        <li>Point Cloud to STEP/BIM Conversion</li>
+        <li>Interior Layouts & Digital Factory Integration</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Project Highlights</h2>
+    <ul>
+        <li>DXF to STEP Conversion</li>
+        <li>Conveyor System Design for FedEx & Amazon Warehouses</li>
+        <li>Structural & Industrial Equipment Modeling</li>
+        <li>Reverse Engineering using Geomagic Design X</li>
+        <li>Interior & Architectural Layouts for Digital Factories</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <p>B.Tech in Mechanical Engineering</p>
+</section>
+
+<section>
+    <h2>Why Work With Me</h2>
+    <p>I bring a unique blend of technical expertise and practical experience to every project. With a deep understanding of CAD systems, manufacturing processes, and automation, I deliver efficient, scalable, and production-ready solutions that bridge the gap between design and execution.</p>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <div class="info">
+        <p><strong>Email:</strong> manisankar428@gmail.com</p>
+        <p><strong>Phone:</strong> +91 979127 6545</p>
+        <p><strong>Location:</strong> Tamil Nadu, India</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Mani Sankar | Senior Mechanical Design Engineer</p>
+</footer>
+
+</body>
+</html>
